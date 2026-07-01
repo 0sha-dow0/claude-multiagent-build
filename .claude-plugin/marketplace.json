@@ -1,0 +1,15 @@
+{
+  "name": "multiagent-build-marketplace",
+  "owner": {
+    "name": "SHADAB HOSSAINN SHAIKH",
+    "email": "SHAIKHSHADAB.HOSSAIN@GMAIL.COM"
+  },
+  "plugins": [
+    {
+      "name": "multiagent-build",
+      "source": "./plugins/multiagent-build",
+      "description": "Production-grade multi-agent build: Architect, Coder, Tester, and Tracker subagents driven by an /orchestrate command in strict dependency order until every unit passes.",
+      "version": "1.0.0"
+    }
+  ]
+}

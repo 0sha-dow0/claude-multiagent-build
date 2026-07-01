@@ -1,0 +1,10 @@
+{
+  "name": "multiagent-build",
+  "version": "1.0.0",
+  "description": "Production-grade multi-agent build harness. An /orchestrate command coordinates four Opus subagents (Architect, Coder, Tester, Tracker) through the Agent tool, in strict dependency order, holding a non-negotiable engineering bar until every unit passes.",
+  "author": {
+    "name": "SHADAB HOSAIN SHAIKH",
+    "email": "SHAIKHSHADAB.HOSSAIN@GMAIL.COM"
+  },
+  "keywords": ["orchestration", "subagents", "multi-agent", "tdd", "architecture"]
+}

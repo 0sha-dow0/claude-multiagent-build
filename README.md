@@ -12,7 +12,7 @@ An `/orchestrate` slash command coordinates four Opus subagents through the `Age
 ## Install
 
 ```
-/plugin marketplace add YOUR_GITHUB_USERNAME/claude-multiagent-build
+/plugin marketplace add 0sha-dow0/claude-multiagent-build
 /plugin install multiagent-build@multiagent-build-marketplace
 ```
 
